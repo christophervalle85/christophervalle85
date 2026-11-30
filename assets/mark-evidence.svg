@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <title>Evidence report</title>
+  <rect width="80" height="80" rx="13" fill="#111c28"/>
+  <g fill="none" stroke="#bcd2e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 57V14h32"/>
+    <path d="M25 21h26l12 12v33H25ZM51 21v12h12"/>
+    <path d="M33 34h11m-11 9v13h6m-6-12h6"/>
+  </g>
+  <path d="M44 44h10m-10 12h10" fill="none" stroke="#78b5f5" stroke-width="4" stroke-linecap="round"/>
+</svg>
