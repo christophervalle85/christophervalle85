@@ -2,7 +2,7 @@
 
 <a href="https://christopher-valle-portfolio.vercel.app/"><picture><source media="(max-width: 543px)" srcset="assets/button-portfolio-phone.png"><img src="assets/button-portfolio.png" width="38.1%" alt="Portfolio"></picture></a><a href="https://christopher-valle-portfolio.vercel.app/assets/christopher_valle_resume.pdf"><picture><source media="(max-width: 543px)" srcset="assets/button-resume-phone.png"><img src="assets/button-resume.png" width="28.2%" alt="Résumé"></picture></a><a href="https://www.linkedin.com/in/christophervalle8/"><picture><source media="(max-width: 543px)" srcset="assets/button-linkedin-phone.png"><img src="assets/button-linkedin.png" width="33.6%" alt="LinkedIn"></picture></a>
 
-I'm a software engineer, and I build software for the parts of my day that take longer than they should. At La Perla, a two-register grocery, I run the systems and wrote Python tools that update prices and inventory for about 2,000 products. I have a computer science degree from the University of Memphis (2025, summa cum laude).
+I am a software engineer who enjoys listening to music and traveling! I love to create new software and apps that help me manage my daily life and improve my productivity.
 
 <a href="https://github.com/christophervalle85?tab=repositories"><img src="assets/sign.png" width="40%" alt="Select a project, or see all my repositories"></a><a href="#user-content-containerguard"><img src="assets/arcade-1.png" width="20%" alt="ContainerGuard"></a><a href="#user-content-training-ledger"><img src="assets/arcade-2.png" width="20%" alt="Training Ledger"></a><a href="#user-content-memphis-zoo-frog-app"><img src="assets/arcade-3.png" width="20%" alt="Memphis Zoo frog app"></a>
 
